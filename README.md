@@ -1,6 +1,3 @@
-: filters is now a separate stack. In previous releases, it was part of
-[common](common).
-
 ## Pre-requisite: Pluginlib
 
 Filters are closely linked to
@@ -136,8 +133,7 @@ for the class call
 PLUGINLIB_REGISTER_PLUGIN(UniqueFullClassNameSoSpecialCharacters, my_package::ClassName, filters::FilterBase<Type>)
 ```
 
-: A new simpler plugin macro
-is now recommended: 
+A new simpler plugin macro is now recommended:
 
 ```
 PLUGINLIB_EXPORT_PLUGIN(my_package::ClassName, filters::FilterBase<Type>)
@@ -145,10 +141,10 @@ PLUGINLIB_EXPORT_PLUGIN(my_package::ClassName, filters::FilterBase<Type>)
 
  1. Create a plugin
 description file, see [pluginlib](https://index.ros.org/p/pluginlib) 1.
-Add an export to your [manifest.xml](Manifest) pointing to the plugin
+Add an export to your `manifest.xml` pointing to the plugin
 description file, see [pluginlib](https://index.ros.org/p/pluginlib) 1.
 Make sure you depend on the `filters` package in your
-[manifest.xml](Manifest).
+`manifest.xml`.
 
 ## MultiChannelFilterBase and MultiChannelFilterChain
 
